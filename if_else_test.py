@@ -108,7 +108,7 @@ else:
 # Take a character as input and check whether it is a vowel or consonant.
 
 word = input("Enter any Character: ")
-if word.low() in ["a","e","i","o","u"]:
+if word in "AEIOUaeiou":
     print("Yes ! it's VOWEL")
 else:
     print("It's Consonant")
